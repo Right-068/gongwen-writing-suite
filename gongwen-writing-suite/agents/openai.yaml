@@ -1,0 +1,4 @@
+interface:
+  display_name: "公文写作融合套件"
+  short_description: "面向中国公文的起草、改写、审核、排版与流程交付套件"
+  default_prompt: "Use $gongwen-writing-suite to draft and review a Chinese official document from my materials."
